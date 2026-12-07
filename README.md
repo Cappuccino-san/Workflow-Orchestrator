@@ -1,5 +1,17 @@
 # AI Workflow Orchestrator
 
+[![CI](https://github.com/Cappuccino-san/Workflow-Orchestrator/actions/workflows/ci.yml/badge.svg)](https://github.com/Cappuccino-san/Workflow-Orchestrator/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/fastapi-API-009688?logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/langchain-LLM-1C3C3C?logo=langchain&logoColor=white)
+![Pydantic](https://img.shields.io/badge/pydantic-v2-E92063?logo=pydantic&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-audit-003B57?logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)
+<br>
+[![License](https://img.shields.io/github/license/Cappuccino-san/Workflow-Orchestrator?label=License&color=9e9e9e)](https://github.com/Cappuccino-san/Workflow-Orchestrator/blob/main/LICENSE)
+![Deterministic Rules](https://img.shields.io/badge/Triage-Deterministic_Rules_P1--P4-1B4F72)
+![Confidence Gate](https://img.shields.io/badge/Gate-Human--in--the--Loop-1B4F72)
+
 Unified triage for **tickets, emails, and log alerts**: every incoming item is
 classified, prioritized by **deterministic business rules**, routed to the
 right team, and recorded in a full audit trail.
