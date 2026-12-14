@@ -27,9 +27,7 @@ class LLMClassifier:
         try:
             from langchain_openai import ChatOpenAI
         except ImportError as exc:  # pragma: no cover - depends on optional extra
-            raise RuntimeError(
-                "LLM mode needs the 'llm' extra: pip install -e '.[llm]'"
-            ) from exc
+            raise RuntimeError("LLM mode needs the 'llm' extra: pip install -e '.[llm]'") from exc
 
         llm = ChatOpenAI(model=model, temperature=0)
         self._chain = llm.with_structured_output(Classification)

@@ -12,7 +12,9 @@ def item(text: str, subject: str = "", source: SourceType = SourceType.TICKET) -
 
 
 def test_phishing_classifies_as_security():
-    result = RulesClassifier().classify(item("Possible phishing email, looks like a breach attempt"))
+    result = RulesClassifier().classify(
+        item("Possible phishing email, looks like a breach attempt")
+    )
     assert result.category == Category.SECURITY
     assert result.confidence >= 0.65
 
@@ -35,9 +37,7 @@ def test_low_confidence_goes_to_human_review():
 
 
 def test_security_item_auto_routes_to_security_queue_as_p1():
-    result = make_orchestrator().process(
-        item("Urgent phishing breach attempt", subject="Phishing")
-    )
+    result = make_orchestrator().process(item("Urgent phishing breach attempt", subject="Phishing"))
     assert result.auto_routed is True
     assert result.decision.queue == "security"
     assert result.decision.priority == Priority.P1
