@@ -15,11 +15,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from workflow_orchestrator.audit import AuditLog  # noqa: E402
-from workflow_orchestrator.cli import main as demo_main  # noqa: E402
-from workflow_orchestrator.config import Settings  # noqa: E402
-from workflow_orchestrator.ingest import load_items  # noqa: E402
-from workflow_orchestrator.orchestrator import Orchestrator  # noqa: E402
+from workflow_orchestrator.audit import AuditLog
+from workflow_orchestrator.cli import main as demo_main
+from workflow_orchestrator.config import Settings
+from workflow_orchestrator.ingest import load_items
+from workflow_orchestrator.orchestrator import Orchestrator
 
 
 def main() -> int:
