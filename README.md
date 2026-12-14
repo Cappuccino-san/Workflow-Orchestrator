@@ -1,14 +1,14 @@
 # AI Workflow Orchestrator
 
 [![CI](https://github.com/Cappuccino-san/Workflow-Orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Cappuccino-san/Workflow-Orchestrator/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/Cappuccino-san/Workflow-Orchestrator)](https://github.com/Cappuccino-san/Workflow-Orchestrator/releases)
+[![Release](https://img.shields.io/badge/Release-v0.1.0-blue)](https://github.com/Cappuccino-san/Workflow-Orchestrator/releases)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/fastapi-API-009688?logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/pydantic-v2-E92063?logo=pydantic&logoColor=white)
 ![Ruff](https://img.shields.io/badge/ruff-lint%20%26%20format-D7FF64?logo=ruff&logoColor=black)
 ![SQLite](https://img.shields.io/badge/sqlite-audit-003B57?logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)
-[![License](https://img.shields.io/github/license/Cappuccino-san/Workflow-Orchestrator?label=License&color=9e9e9e)](https://github.com/Cappuccino-san/Workflow-Orchestrator/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 Unified triage for **tickets, emails, and log alerts**: every incoming item is classified, prioritized by **deterministic business rules**, routed to the right team, and recorded in a full SQLite audit trail.
 
